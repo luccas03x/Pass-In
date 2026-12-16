@@ -1,11 +1,11 @@
-<h1 align="center">🎟️ NLW Unite</h1>
+<h1 align="center">🎟️ pass.in</h1>
 
 <p align="center">
   Uma página de inscrição e check-in para eventos: você cadastra um participante com nome e e-mail, ele aparece na lista e depois é só confirmar o check-in dele com um clique.
 </p>
 
 <p align="center">
-  <a href="https://luccas03x.github.io/NLW-Unite/"><strong>Acessar o site »</strong></a>
+  <a href="https://luccas03x.github.io/Pass-In/"><strong>Acessar o site »</strong></a>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-Esse é um site feito com HTML, CSS e JavaScript, usando só a biblioteca **Day.js** para mostrar as datas. Fiz ele em 2024, durante a **NLW Unite**, a edição da Next Level Week da [Rocketseat](https://www.rocketseat.com.br/), na trilha de HTML, CSS e JavaScript.
+O **pass.in** é um site de gestão de participantes de eventos, feito com HTML, CSS e JavaScript, usando só a biblioteca **Day.js** para mostrar as datas. Fiz ele em 2024, durante a **NLW Unite**, a edição da Next Level Week da [Rocketseat](https://www.rocketseat.com.br/), na trilha de HTML, CSS e JavaScript.
 
 A página já começa com dez participantes de exemplo, com a data da inscrição e a do check-in. As datas aparecem de forma relativa, como "há 3 anos" ou "há poucos segundos", em vez de dia e hora.
 
@@ -60,6 +60,6 @@ Como usar:
 
 ## 🙏 Créditos
 
-Projeto feito acompanhando as aulas da **NLW Unite**, da [**Rocketseat**](https://www.rocketseat.com.br/). O layout e o código base vieram do material do evento.
+O pass.in foi o projeto da **NLW Unite**, da [**Rocketseat**](https://www.rocketseat.com.br/), e eu fiz a versão da trilha de HTML, CSS e JavaScript acompanhando as aulas. O layout e o código base vieram do material do evento.
 
 Esse é um projeto de estudo, sem fins comerciais.
