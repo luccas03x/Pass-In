@@ -1,4 +1,4 @@
-<h1 align="center">🎟️ pass.in</h1>
+<h1 align="center">🎟️ Pass In</h1>
 
 <p align="center">
   Uma página de inscrição e check-in para eventos: você cadastra um participante com nome e e-mail, ele aparece na lista e depois é só confirmar o check-in dele com um clique.
