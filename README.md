@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-O **pass.in** é um site de gestão de participantes de eventos, feito com HTML, CSS e JavaScript, usando só a biblioteca **Day.js** para mostrar as datas. Fiz ele em 2024, durante a **NLW Unite**, a edição da Next Level Week da [Rocketseat](https://www.rocketseat.com.br/), na trilha de HTML, CSS e JavaScript.
+O **Pass In** é um site de gestão de participantes de eventos, feito com HTML, CSS e JavaScript, usando só a biblioteca **Day.js** para mostrar as datas. Fiz ele em 2024, durante a **NLW Unite**, a edição da Next Level Week da [Rocketseat](https://www.rocketseat.com.br/), na trilha de HTML, CSS e JavaScript.
 
 A página já começa com dez participantes de exemplo, com a data da inscrição e a do check-in. As datas aparecem de forma relativa, como "há 3 anos" ou "há poucos segundos", em vez de dia e hora.
 
@@ -60,6 +60,6 @@ Como usar:
 
 ## 🙏 Créditos
 
-O pass.in foi o projeto da **NLW Unite**, da [**Rocketseat**](https://www.rocketseat.com.br/), e eu fiz a versão da trilha de HTML, CSS e JavaScript acompanhando as aulas. O layout e o código base vieram do material do evento.
+O Pass In foi o projeto da **NLW Unite**, da [**Rocketseat**](https://www.rocketseat.com.br/), e eu fiz a versão da trilha de HTML, CSS e JavaScript acompanhando as aulas. O layout e o código base vieram do material do evento.
 
 Esse é um projeto de estudo, sem fins comerciais.
