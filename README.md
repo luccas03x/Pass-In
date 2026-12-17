@@ -61,5 +61,3 @@ Como usar:
 ## 🙏 Créditos
 
 O Pass In foi o projeto da **NLW Unite**, da [**Rocketseat**](https://www.rocketseat.com.br/), e eu fiz a versão da trilha de HTML, CSS e JavaScript acompanhando as aulas. O layout e o código base vieram do material do evento.
-
-Esse é um projeto de estudo, sem fins comerciais.
